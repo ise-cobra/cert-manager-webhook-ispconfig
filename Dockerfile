@@ -2,7 +2,7 @@
 
 # Build stage runs on the build host and cross-compiles for the target platform, so
 # multi-arch images need no emulation.
-FROM --platform=$BUILDPLATFORM golang:1.26.10@sha256:670bb5aa5349ae03b8516764718486f4f16399134bdc9acd0c46a23f043ab05c AS build
+FROM --platform=$BUILDPLATFORM golang:1.26.11@sha256:dd1390438221f8eeb6ac8d2c298a22a55a7212a09d2e66bee100f6103e036d62 AS build
 
 WORKDIR /src
 COPY go.mod go.sum ./
